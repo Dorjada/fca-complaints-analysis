@@ -35,7 +35,7 @@ INNER JOIN dbo.opened_complaints AS o
         ON r.Firm_Name = o.Firm_Name
        AND r.Product = o.Product
 WHERE r.Product = 'Banking and credit cards'
-ORDER BY r.Complaint_Rate 
+ORDER BY r.Complaint_Rate DESC;
 
 
 ---Question 4: What are the complaint rates of the banks with the most complaints?
